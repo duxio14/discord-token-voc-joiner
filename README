@@ -1,0 +1,3 @@
+Token voc :
+    - Mettre l'id du salon et l'id du serveur dans config.json
+    - mettre les tokens dans tokens.txt (vous pouvez aussi les mettre sous le format : email:mdp:token ça modif auto)
